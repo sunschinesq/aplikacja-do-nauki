@@ -2,6 +2,15 @@
 // Nowy wpis dopisuj NA GÓRZE listy; „v” musi być unikalne i rosnące (data + litera, np. "2026-10-29b").
 window.CHANGELOG = [
   {
+    v: "2026-11-28a",
+    date: "28 listopada 2026",
+    items: [
+      "🧩 Diagnoza sprawności poznawczych: 5 nowych tematów z materiałów dr Prackiej, które dodałaś na Dysk – Wstęp (zaliczenie, inteligencja, testy a kwestionariusze), Dobry test i krytyka testów inteligencji, Testy Cattella (CFT 20-R, CFT 3), WAIS-R(PL) oraz Diagnoza kliniczna na podstawie WAIS-R(PL) z profilami wyników.",
+      "📌 Prawdziwe zagadnienia do kolokwium z etyki (16 pytań z numerami stron z lektury) z wzorcowymi odpowiedziami – w „Zagadnieniach” i w nowym egzaminie pisemnym z tego przedmiotu.",
+      "🃏 78 nowych fiszek, 58 par do gier, 36 pytań w quizie i 4 pytania otwarte."
+    ]
+  },
+  {
     v: "2026-11-19f",
     date: "19 listopada 2026",
     items: [

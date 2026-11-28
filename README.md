@@ -11,7 +11,7 @@ Podział odpowiada folderom z Dysku Google („drugi rok JULIA / 1 semestr”):
 | Psychologia osobowości | 12 tematów (w tym marzenia senne z ćwiczeń): notatki, 358 fiszek, 135 pytań quizowych, 79 prawdziwych zagadnień egzaminacyjnych z odpowiedziami |
 | Metodologia badań i statystyka | 11 tematów (wykład + ćwiczenia): notatki, 201 fiszek, 165 pytań (w tym wszystkie 100 pytań ze statystyki z kluczem) |
 | Wprowadzenie do diagnostyki psychologicznej | 10 tematów (9 wykładów + słowniczek): notatki, 182 fiszki, 66 pytań, 51 zagadnień z listy pytań egzaminacyjnych |
-| Diagnoza sprawności poznawczych | 8 tematów (etyka diagnozy, testy, trafność i SEM, adaptacja): notatki, 86 fiszek, 36 pytań |
+| Diagnoza sprawności poznawczych | 13 tematów (etyka diagnozy, testy, trafność i SEM, adaptacja, inteligencja, krytyka testów, testy Cattella, WAIS-R(PL) i diagnoza kliniczna): notatki, 164 fiszek, 72 pytań, 16 zagadnień do kolokwium z etyki |
 | Podstawy pomocy psychologicznej | 9 tematów (rozmowa diagnostyczna; zaliczenie, studium przypadku, transkrypcja i raport z badania – materiały dr Sucheckiej): notatki, 124 fiszki, 57 pytań w quizie |
 | Angielski – lektorat | 2 tematy (Psychology vocabulary I, zaliczenie 23.11): 22 słówka, 22 pytania |
 

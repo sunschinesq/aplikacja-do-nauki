@@ -21,6 +21,7 @@ const FILES = [
   "data/diagnostyka.js",
   "data/diagnostyka-zagadnienia.js",
   "data/poznawcze.js",
+  "data/poznawcze-zagadnienia.js",
   "data/pomoc.js",
   "data/angielski.js",
   "data/pytania-dodatkowe.js",

@@ -1,5 +1,7 @@
 // Diagnoza sprawności poznawczych (dr Joanna Pracka). Opracowane na podstawie plików z Dysku (folder „pracka”):
-// Etyka diagnosty.pdf (prezentacja z wykładu), Etyka_notatka_pelna.pdf (Brzeziński i in., 2019, rozdz. 6, 12, 14).
+// Etyka diagnosty.pdf (prezentacja z wykładu), Etyka_notatka_pelna.pdf (Brzeziński i in., 2019, rozdz. 6, 12, 14),
+// a od 28.11.2026 także: Diagnoza Wstęp.pdf, Cechy dobrego testu.pdf, Krytyka testów inteligencji.pdf, Cattel.pdf,
+// WAIS-R(PL).pdf, Diagnoza kliniczna na podstawie WAIS-R(PL).pdf, Etyka zawodu psychologa-zagadnienia do kolokwium.pdf.
 window.SUBJECTS = window.SUBJECTS || [];
 window.SUBJECTS.push({
   id: "poznawcze",
@@ -8,10 +10,18 @@ window.SUBJECTS.push({
   icon: "🧩",
   color: "#f06595",
   // format egzaminu orientacyjny – zmień, gdy poznasz zasady
-  exam: { questions: 20, minutes: 20, pass: 11, note: "Format orientacyjny (20 pytań, 20 minut, próg 11) – nie znam dokładnych zasad egzaminu." },
+  exam: { questions: 20, minutes: 20, pass: 11, note: "Format orientacyjny (20 pytań, 20 minut, próg 11). Zaliczenie u dr Prackiej: frekwencja, sprawozdanie z badania, test pisemny i wejściówki." },
+  openExam: { questions: 4, minutes: 30, note: "Pytania z listy „Etyka zawodu psychologa – zagadnienia do kolokwium” (dr Pracka). Liczba pytań i czas są orientacyjne." },
   sources: [
     "pracka: Etyka diagnosty.pdf – prezentacja dr Joanny Prackiej „Zagadnienia etyczne dot. procesu diagnozy psychologicznej”",
     "pracka: Etyka_notatka_pelna.pdf – Brzeziński, Chyrowicz, Toeplitz, Toeplitz-Winiewska (2019), Etyka zawodu psychologa, rozdz. 6, 12, 14",
+    "pracka: Diagnoza Wstęp.pdf – zaliczenie, definicja inteligencji, testy a kwestionariusze",
+    "pracka: Cechy dobrego testu.pdf – ulotka Pracowni Testów Psychologicznych PTP „Jak wybrać dobry test?”",
+    "pracka: Krytyka testów inteligencji.pdf – cechy testów inteligencji, krytyka zadań i ideologii testowej",
+    "pracka: Cattel.pdf – Neutralne Kulturowo Testy Cattella (CFT 1-R, CFT 20-R, CFT 3)",
+    "pracka: WAIS-R(PL).pdf – Wechsler, budowa i przebieg badania WAIS-R(PL)",
+    "pracka: Diagnoza kliniczna na podstawie WAIS-R(PL).pdf – interpretacja kliniczna podtestów i profile wyników",
+    "pracka: Etyka zawodu psychologa-zagadnienia do kolokwium.pdf – lista zagadnień do kolokwium z etyki (z numerami stron)",
     "falewicz: folder pusty – po dodaniu materiałów pojawią się tu kolejne tematy"
   ],
   topics: [
@@ -507,6 +517,429 @@ Drwal ostrzega przed „bałwochwalczym” podejściem do retranslacji – liczy
         { q: "Samo przetłumaczenie testu z zachowaniem obcych norm to:", o: ["adaptacja pełna", "pseudoadaptacja", "tłumaczenie wsteczne", "standaryzacja"], a: 1, e: "Największe zastrzeżenia etyczne." },
         { q: "Który test jest przykładem testu culture-reduced?", o: ["MMPI-2", "Test Matryc Ravena", "WISKAD", "TAT"], a: 1, e: "Ale i on nie jest w pełni neutralny kulturowo." },
         { q: "W tłumaczeniu wstecznym:", o: ["jeden tłumacz tłumaczy dwa razy", "inny tłumacz przekłada wersję B z powrotem na A", "test tłumaczy się automatycznie", "pomija się analizy psychometryczne"], a: 1, e: "A → B → A, potem sprawdzanie równoważności." }
+      ]
+    },
+    // ------------------------------------------------------------------
+    {
+      id: "wstep-inteligencja",
+      title: "Wstęp: zaliczenie, inteligencja, testy a kwestionariusze",
+      notes: `
+Źródło: *Diagnoza Wstęp.pdf* (dr Joanna Pracka).
+
+## Zaliczenie przedmiotu
+- **Frekwencja** – obecność 100% = **extra bonus**.
+- **Przeprowadzenie badania i sprawozdanie** z niego (z załączonym **arkuszem** z badania).
+- **Test pisemny**.
+- **Wejściówki** na kolejnych zajęciach.
+- **Lektura**: Brzeziński, Chyrowicz, Toeplitz, Toeplitz-Winiewska (2019), *Etyka zawodu psychologa* – rozdz. **6** (podstawowe zasady), **12** (etyczne prowadzenie diagnozy), **14** (stosowanie testów).
+- Obszary diagnozy sprawności poznawczych: **intelekt, pamięć, uwaga**.
+
+## Inteligencja
+- **Definicja**: zdolność do **przystosowania się do okoliczności** dzięki:
+  - dostrzeganiu **abstrakcyjnych relacji**,
+  - korzystaniu z **uprzednich doświadczeń**,
+  - skutecznej **kontroli nad własnymi procesami poznawczymi**.
+- **Koncepcja Raymonda Cattella**:
+  - **inteligencja płynna (ogólna)** – podstawowy, potencjalny czynnik zdolności,
+  - **inteligencja skrystalizowana** – zdolności nabyte w doświadczeniu: **werbalne, liczbowe, abstrakcyjno-logiczne, społeczne, twórcze, wzrokowo-przestrzenne**.
+
+## Narzędzia: testy a kwestionariusze
+Oba rodzaje narzędzi powstają w oparciu o **konkretną teorię** („nie wiszą w próżni”).
+
+| | Testy | Kwestionariusze |
+|---|---|---|
+| **Zalety** | mierzą **faktycznie posiadane** zdolności; ocena na podstawie **obiektywnej sprawności** rozwiązywania zadań; odpowiedzi **nie zależą od aprobaty społecznej** | odwołują się do **doświadczeń życiowych**; łatwiej je skonstruować i ustalić klucze; prosty sposób oceny; łatwe w stosowaniu |
+| **Wady** | zadania to „**wymyślone**” problemy, nieangażujące osobiście; trudno je konstruować i ustalać klucze; skomplikowana ocena; bywają trudne w stosowaniu | wymagają **wglądu i bogatej samowiedzy**; wyniki mogą zbyt silnie korelować z **cechami osobowości**; podatne na **aprobatę społeczną** |
+
+> Uwaga na kolokwium! W **diagnozie sprawności poznawczych stosuje się testy, a nie kwestionariusze** – bo mierzą faktycznie posiadane zdolności na podstawie obiektywnej sprawności wykonania zadań i nie zależą od aprobaty społecznej ani od samowiedzy badanego.
+`,
+      flashcards: [
+        ["Elementy zaliczenia diagnozy sprawności poznawczych", "Frekwencja (100% = bonus), przeprowadzenie badania i sprawozdanie z arkuszem, test pisemny, wejściówki."],
+        ["Lektura do przedmiotu – które rozdziały?", "Brzeziński i in. (2019), Etyka zawodu psychologa: rozdz. 6, 12 i 14."],
+        ["Trzy obszary diagnozy sprawności poznawczych", "Intelekt, pamięć, uwaga."],
+        ["Definicja inteligencji (wykład dr Prackiej)", "Zdolność do przystosowania się do okoliczności dzięki dostrzeganiu abstrakcyjnych relacji, korzystaniu z uprzednich doświadczeń i skutecznej kontroli nad własnymi procesami poznawczymi."],
+        ["Inteligencja płynna vs skrystalizowana (Cattell)", "Płynna – ogólny, potencjalny czynnik zdolności; skrystalizowana – zdolności nabyte w doświadczeniu."],
+        ["Rodzaje zdolności w inteligencji skrystalizowanej", "Werbalne, liczbowe, abstrakcyjno-logiczne, społeczne, twórcze, wzrokowo-przestrzenne."],
+        ["Zalety testów", "Mierzą faktycznie posiadane zdolności, ocena na podstawie obiektywnej sprawności, odpowiedzi nie zależą od aprobaty społecznej."],
+        ["Wady testów", "„Wymyślone” problemy nieangażujące osobiście, trudna konstrukcja i klucze, skomplikowana ocena, bywają trudne w stosowaniu."],
+        ["Zalety kwestionariuszy", "Odwołują się do doświadczeń życiowych, łatwiej je skonstruować, prosta ocena, łatwe w stosowaniu."],
+        ["Wady kwestionariuszy", "Wymagają wglądu i samowiedzy, mogą korelować z cechami osobowości, podatne na aprobatę społeczną."],
+        ["Dlaczego w diagnozie sprawności poznawczych stosuje się testy, a nie kwestionariusze?", "Bo mierzą faktycznie posiadane zdolności na podstawie obiektywnej sprawności i nie zależą od aprobaty społecznej ani samowiedzy."]
+      ],
+      pairs: [
+        ["Obecność 100%", "extra bonus"],
+        ["Rozdział 12 lektury", "etyczne prowadzenie diagnozy"],
+        ["Rozdział 14 lektury", "stosowanie testów"],
+        ["Inteligencja płynna", "potencjalny czynnik ogólny"],
+        ["Inteligencja skrystalizowana", "zdolności nabyte w doświadczeniu"],
+        ["Testy", "niezależne od aprobaty społecznej"],
+        ["Kwestionariusze", "wymagają wglądu i samowiedzy"],
+        ["Narzędzia psychologiczne", "nie wiszą w próżni – mają teorię"]
+      ],
+      quiz: [
+        { q: "Dlaczego w diagnozie sprawności poznawczych stosuje się testy, a nie kwestionariusze?", o: ["testy mierzą faktycznie posiadane zdolności i nie zależą od aprobaty społecznej", "testy są łatwiejsze w konstrukcji", "kwestionariusze są zakazane", "testy nie wymagają norm"], a: 0, e: "Kwestionariusze wymagają samowiedzy i są podatne na aprobatę społeczną." },
+        { q: "Która cecha jest WADĄ kwestionariuszy?", o: ["podatność na aprobatę społeczną", "odwoływanie się do doświadczeń życiowych", "prosty sposób oceny", "łatwość stosowania"], a: 0, e: "Wymagają też wglądu i samowiedzy." },
+        { q: "Która cecha jest WADĄ testów?", o: ["zadania to „wymyślone” problemy nieangażujące badanego osobiście", "zależność od aprobaty społecznej", "wymóg bogatej samowiedzy", "zbyt prosta konstrukcja"], a: 0, e: "Testy trudno też konstruować i oceniać." },
+        { q: "Inteligencja skrystalizowana to:", o: ["zdolności nabyte w doświadczeniu", "wrodzony potencjał intelektualny", "szybkość reakcji", "pamięć robocza"], a: 0, e: "Płynna – potencjał; skrystalizowana – nabyte zdolności (Cattell)." },
+        { q: "Który element NIE należy do zaliczenia przedmiotu?", o: ["referat na wybrany temat", "test pisemny", "sprawozdanie z badania z arkuszem", "wejściówki"], a: 0, e: "Do tego frekwencja – 100% obecności to bonus." }
+      ]
+    },
+    // ------------------------------------------------------------------
+    {
+      id: "dobry-test",
+      title: "Dobry test i krytyka testów inteligencji",
+      notes: `
+Źródła: *Cechy dobrego testu.pdf* (ulotka Pracowni Testów Psychologicznych PTP) i *Krytyka testów inteligencji.pdf* (dr Joanna Pracka).
+
+## Jak wybrać Dobry Test? (Pracownia Testów PTP)
+1. **Co chcemy mierzyć?** Najpierw ustalamy, jaką właściwość chcemy zmierzyć. **Nazwa testu to tylko wskazówka** – zawsze sprawdź **definicję mierzonej zmiennej** podaną przez autora.
+2. **Każdy Dobry Test ma autora** (i wydawcę przy testach komercyjnych) – to oni odpowiadają za jakość narzędzia. Test bez autora budzi podejrzenia co do **legalności**. Każdą modyfikację (zmiana pytań, wersja elektroniczna) trzeba **konsultować z właścicielem praw**.
+3. **Dobry Test jest rzetelny** – każdy pomiar ma błąd; im wyższa rzetelność, tym dokładniejszy pomiar. Szczególnie ważne w **diagnozie indywidualnej** – tam rzetelność ma być jak najwyższa.
+4. **Dobry Test jest trafny** – autor musi **udowodnić empirycznie** (badania trafnościowe), że test mierzy to, co miał mierzyć: np. różnice między grupami, opinie ekspertów, trafne przewidywania.
+5. **Dobry Test ma polskie normy** – ten sam wynik (np. 15/20) może być wysoki lub niski zależnie od grupy odniesienia. Sprawdź: czy są normy dla **naszej populacji**, **z którego roku** pochodzą i czy grupa normalizacyjna **odzwierciedla strukturę populacji**.
+
+> Jeśli autor lub wydawca nie ujawnia rzetelności i trafności – **koniecznie o nie zapytaj!**
+
+**Wytyczne ITC** (Międzynarodowa Komisja ds. Testów) – kompetentny użytkownik testów: wybiera testy odpowiednie w danej sytuacji, unika testów z niejasną dokumentacją techniczną, stosuje testy tylko do celów z dowodami trafności, oferuje tylko usługi, do których ma kwalifikacje, i **bierze odpowiedzialność** za wybór testów i zalecenia.
+
+## Testy inteligencji – 4 cechy
+**Testy inteligencji i zdolności** to **wystandaryzowane i znormalizowane** narzędzia mierzące sprawność intelektualną na podstawie efektywności wykonywania zadań umysłowych.
+| Cecha | Na czym polega |
+|---|---|
+| **konwergencyjny charakter zadań** | badany ma znaleźć odpowiedź **z góry założoną** przez konstruktora |
+| **wystandaryzowany** | ujednolicenie zadań, procedury i oceny – „**w imię sprawiedliwości**” |
+| **znormalizowany** | statystyczny układ odniesienia – wynik na tle **próby normalizacyjnej** |
+| **ujęcie ilościowe** | „**w imię obiektywności**” |
+
+## Krytyka testów inteligencji
+Krytyka dotyczy **zadań testowych** i **ideologii testowej**.
+
+**Krytyka zadań testowych**
+- Testy mierzą **aktualne możliwości**, a nie **potencjał** – mają wartość **diagnostyczną, nie prognostyczną**, więc selekcja do szkół czy na stanowiska za ich pomocą jest bezpodstawna.
+- **„Sztuczność” i „oderwanie od życia”** – badanie w sztucznej izolacji od realnych sytuacji; zadania są **konwergencyjne (0:1)**, a życie wymaga dostrzegania wielu rozwiązań i wyboru.
+- Zadania **nie wymagają poszukiwania, selekcji i oceny informacji**.
+- Mierzą głównie **„inteligencję akademicką”** (liczby, słowa, symbole).
+- Badany podlega **sterowaniu zewnętrznemu**.
+
+**Krytyka ideologii testowej** – dotyczy **ilościowego** charakteru diagnozy i **statystycznego układu odniesienia**:
+- wynik informuje tylko o **pozycji badanego w grupie** – to słaby punkt wyjścia do działań korekcyjnych, które wymagają wiedzy o **sposobach funkcjonowania**, a nie tylko o efektach,
+- **nieuwzględnianie cech jakościowych** odpowiedzi,
+- pozorna **„sprawiedliwość”** (lęk egzaminacyjny, koncentracja uwagi, motywacja badanego),
+- statystyczny układ odniesienia ogranicza **praktyczną użyteczność** diagnozy.
+
+## Kierunki modyfikacji testów
+- przybliżenie zadań **„do życia”** – zadania **dywergencyjne** albo wymagające oceny i selekcji danych,
+- **analiza błędnych odpowiedzi**,
+- zmiana strategii doboru zadań – dbałość o **trafność teoretyczną**,
+- **indywidualizacja** przebiegu badania – pytanie o **uzasadnienie odpowiedzi**.
+`,
+      flashcards: [
+        ["5 wskazówek wyboru Dobrego Testu (PTP)", "Wiedz, co chcesz mierzyć; test ma autora; jest rzetelny; jest trafny; ma polskie normy."],
+        ["Dlaczego nazwa testu to tylko wskazówka?", "Bo trzeba sprawdzić definicję mierzonej zmiennej zaproponowaną przez autora."],
+        ["Test bez autora", "Budzi podejrzenia co do legalności; za jakość odpowiadają autor i wydawca."],
+        ["Kiedy rzetelność testu jest szczególnie ważna?", "W diagnozie indywidualnej – tam powinna być jak najwyższa."],
+        ["Czym potwierdza się trafność testu?", "Badaniami trafnościowymi: różnice między grupami, opinie ekspertów, trafne przewidywania."],
+        ["Co sprawdzić w normach testu?", "Czy są dla naszej populacji, z którego roku pochodzą i czy grupa normalizacyjna odzwierciedla strukturę populacji."],
+        ["Wytyczne ITC dla użytkownika testów", "Wybierać odpowiednie testy, unikać testów z niejasną dokumentacją, stosować tylko do celów z dowodami trafności, mieć kwalifikacje, brać odpowiedzialność."],
+        ["Definicja testów inteligencji i zdolności", "Wystandaryzowane i znormalizowane narzędzia mierzące sprawność intelektualną na podstawie efektywności wykonywania zadań umysłowych."],
+        ["4 cechy testu inteligencji", "Konwergencyjny charakter zadań, standaryzacja („w imię sprawiedliwości”), normalizacja, ujęcie ilościowe („w imię obiektywności”)."],
+        ["Konwergencyjny charakter zadań", "Badany ma znaleźć odpowiedź z góry założoną przez konstruktora testu (0:1)."],
+        ["Czego dotyczy krytyka testów inteligencji?", "Zadań testowych i ideologii testowej."],
+        ["Testy mierzą aktualne możliwości, a nie potencjał – co z tego wynika?", "Mają wartość diagnostyczną, nie prognostyczną – selekcja do szkół czy na stanowiska tylko na ich podstawie jest bezpodstawna."],
+        ["Zarzut „sztuczności” zadań testowych", "Badanie w izolacji od realnych sytuacji; zadania konwergencyjne, a życie wymaga dostrzegania wielu rozwiązań."],
+        ["„Inteligencja akademicka”", "To, co głównie mierzą testy – z uwagi na materiał zadań (liczby, słowa, symbole)."],
+        ["Krytyka ideologii testowej", "Dotyczy ilościowej diagnozy i statystycznego układu odniesienia: wynik mówi tylko o pozycji w grupie, pomija cechy jakościowe, pozorna sprawiedliwość."],
+        ["Pozorna „sprawiedliwość” testów", "Wynik zależy też od lęku egzaminacyjnego, koncentracji i motywacji badanego."],
+        ["Kierunki modyfikacji testów", "Zadania „bliżej życia” (dywergencyjne), analiza błędnych odpowiedzi, dbałość o trafność teoretyczną, indywidualizacja (pytanie o uzasadnienie)."]
+      ],
+      pairs: [
+        ["Test bez autora", "podejrzenie nielegalności"],
+        ["Rzetelność", "dokładność pomiaru"],
+        ["Trafność", "czy mierzy to, co miał mierzyć"],
+        ["Normy", "grupa odniesienia dla wyniku"],
+        ["ITC", "Międzynarodowa Komisja ds. Testów"],
+        ["Standaryzacja", "w imię sprawiedliwości"],
+        ["Ujęcie ilościowe", "w imię obiektywności"],
+        ["Zadania konwergencyjne", "jedna z góry założona odpowiedź"],
+        ["Zadania dywergencyjne", "wiele możliwych rozwiązań"],
+        ["Testy inteligencji", "wartość diagnostyczna, nie prognostyczna"],
+        ["Inteligencja akademicka", "liczby, słowa, symbole"],
+        ["Indywidualizacja badania", "pytanie o uzasadnienie odpowiedzi"]
+      ],
+      open: [
+        { q: "Jakie cechy powinien mieć Dobry Test (wskazówki Pracowni Testów PTP)?", a: "1) **Wiadomo, co mierzy** – sprawdzamy definicję zmiennej podaną przez autora (nazwa to tylko wskazówka). 2) **Ma autora** (i wydawcę) – odpowiadają za jakość; test bez autora budzi podejrzenia o legalność, modyfikacje konsultuje się z właścicielem praw. 3) **Jest rzetelny** – zwłaszcza w diagnozie indywidualnej. 4) **Jest trafny** – potwierdzony badaniami trafnościowymi. 5) **Ma polskie normy** – dla właściwej populacji, aktualne, z reprezentatywną grupą normalizacyjną. Jeśli wydawca nie podaje rzetelności i trafności – trzeba o nie zapytać." },
+        { q: "Omów krytykę testów inteligencji.", a: "Testy inteligencji mają 4 cechy: **konwergencyjne zadania**, **standaryzację**, **normalizację** i **ujęcie ilościowe**. Krytyka dotyczy: **zadań testowych** – mierzą aktualne możliwości, a nie potencjał (wartość diagnostyczna, nie prognostyczna), są sztuczne i oderwane od życia, nie wymagają poszukiwania i selekcji informacji, mierzą inteligencję akademicką, badany jest sterowany z zewnątrz; oraz **ideologii testowej** – wynik pokazuje tylko pozycję w grupie (słaba podstawa do korekcji), pomija cechy jakościowe odpowiedzi, „sprawiedliwość” jest pozorna (lęk, koncentracja, motywacja). Kierunki modyfikacji: zadania dywergencyjne, analiza błędów, trafność teoretyczna, indywidualizacja badania." }
+      ],
+      quiz: [
+        { q: "Według Pracowni Testów PTP nazwa testu to:", o: ["tylko wskazówka – trzeba sprawdzić definicję zmiennej podaną przez autora", "gwarancja tego, co test mierzy", "element normy", "wskaźnik rzetelności"], a: 0, e: "Pierwsza wskazówka: wiedz, co chcesz mierzyć." },
+        { q: "Rzetelność testu powinna być możliwie najwyższa zwłaszcza w:", o: ["diagnozie indywidualnej", "badaniach grupowych", "badaniach pilotażowych", "testach komercyjnych"], a: 0, e: "Im wyższa rzetelność, tym mniejszy błąd pomiaru." },
+        { q: "Standaryzacja testu inteligencji służy według wykładu:", o: ["sprawiedliwości", "obiektywności", "trafności prognostycznej", "anonimowości"], a: 0, e: "Ujęcie ilościowe – „w imię obiektywności”." },
+        { q: "Zarzut, że testy inteligencji mają wartość diagnostyczną, a nie prognostyczną, oznacza, że:", o: ["mierzą aktualne możliwości, a nie potencjał", "nie mają norm", "są nierzetelne", "mierzą tylko osobowość"], a: 0, e: "Dlatego selekcja wyłącznie na ich podstawie jest bezpodstawna." },
+        { q: "Który zarzut dotyczy ideologii testowej, a nie zadań?", o: ["wynik informuje tylko o pozycji badanego w grupie", "zadania są oderwane od życia", "zadania nie wymagają selekcji informacji", "testy mierzą inteligencję akademicką"], a: 0, e: "Ideologia testowa = ilościowa diagnoza i statystyczny układ odniesienia." },
+        { q: "Który kierunek modyfikacji testów polega na pytaniu badanego o uzasadnienie odpowiedzi?", o: ["indywidualizacja przebiegu badania", "analiza błędnych odpowiedzi", "zmiana strategii doboru zadań", "zadania dywergencyjne"], a: 0, e: "Pozostałe kierunki: zadania bliżej życia, analiza błędów, trafność teoretyczna." }
+      ]
+    },
+    // ------------------------------------------------------------------
+    {
+      id: "cattell-cft",
+      title: "Testy Cattella: CFT 20-R i CFT 3",
+      notes: `
+Źródło: *Cattel.pdf* (dr Joanna Pracka).
+
+## Neutralne Kulturowo Testy Cattella
+- Stworzone przez **Raymonda Cattella** w I połowie XX w. jako **miary inteligencji płynnej** (model inteligencji płynnej i skrystalizowanej).
+- **Inteligencja płynna** – podstawowy czynnik zdolności (**„basic intelligence”**; hierarchiczne teorie inteligencji): wyznacznik ogólnych, **potencjalnych** możliwości intelektualnych, przy założeniu rozwoju w optymalnych warunkach **wewnętrznych** (motywacyjnych) i **zewnętrznych** (środowiskowych).
+- Cattell uważał, że metoda do szacowania inteligencji płynnej powinna być **całkowicie niezależna kulturowo** – opierać się wyłącznie na **materiale niewerbalnym**. Najpierw używał obiektów znanych i uniwersalnych (**słońce, księżyc, gwiazdy**), potem **figur geometrycznych**.
+
+| Wersja | Dla kogo |
+|---|---|
+| **CFT 1-R** | dzieci **4–9 r.ż.** |
+| **CFT 20-R** | **8–59 r.ż.** |
+| **CFT 3** | licealiści, studenci, dorośli z wyższym wykształceniem |
+
+## CFT 20-R
+- Rewizja **CFT 20** (1978, niezmieniany 20 lat): okazał się **za łatwy** – **efekt sufitowy** → wersja zrewidowana z **trudniejszymi zadaniami** i **krótszym czasem** podtestów. Opracowali ją naukowcy niemieccy (**Rudolph Weiß i Bernhard Weiß**, 2006); w Polsce standaryzację i normalizację przeprowadziła **Pracownia Testów Psychologicznych PTP**.
+- „Basic intelligence” mierzona przez CFT 20-R odpowiada za sprawność w **zadaniach logicznych** – odkrywaniu **relacji między figurami**.
+- Zadania **całkowicie bezsłowne**; **ograniczenie czasu** wymusza szybkie przetwarzanie informacji.
+- **Dwa typy operacji umysłowych**:
+  - **edukcja relacji** – wykrywanie zależności między elementami (**analiza**),
+  - **edukcja korelatu** – znajdowanie elementu powiązanego z innymi określoną relacją (**synteza**).
+- Badania **grupowe i indywidualne**; normy dla **8–59 r.ż.**; **2 części**, każda z **4 podtestami**:
+
+| Podtest | Zadanie |
+|---|---|
+| **Serie** | uzupełnić progresywną serię 3 elementów czwartym (z 6 możliwości) – wykryć zasadę serii |
+| **Klasyfikacje** | z 5 figur wskazać **2 różniące się** od pozostałych trzech – dostrzeganie cech wspólnych |
+| **Matryce** | uzupełnić układ uporządkowany według **dwóch zasad jednocześnie** – podwójny układ odniesienia |
+| **Wnioskowanie topologiczne** | wybrać układ elementów, który **replikuje warunki** układu wzorcowego |
+
+- **Procedura**: zaleca się obie części jedna po drugiej (w razie potrzeby można oprzeć diagnozę tylko na Części 1); cały test z instrukcjami – **nie mniej niż 60 minut**. W Polsce jest **wersja komputerowa** i program do obliczania wyników.
+- **Zastosowania**: **selekcja** dorosłych (ocena potencjału do pracy), **doradztwo zawodowe** (programy rozwoju, ścieżki kariery), **poradnictwo szkolne** (dalsze etapy nauczania, uczniowie z trudnościami – programy wyrównawcze: „**diagnoza, prognoza, korekta**”), **badania naukowe** nad inteligencją.
+
+## CFT 3
+- Dla **licealistów, studentów i dorosłych z wyższym wykształceniem**.
+- Badanie indywidualne lub grupowe; czas ograniczony – **ok. 30 minut**.
+- **Dwie analogiczne części – A i B** (osobne zeszyty), każda z **4 testami składowymi**; zadania **zamknięte** (wybór odpowiedzi); arkusz **samokopiujący z kluczem**. Można zrobić badanie **skrócone – tylko część A**.
+- Normy dla wyniku części A oraz dla wyniku ogólnego (A + B).
+
+## Krytyka testów neutralnych kulturowo
+- Czy da się zbudować test **niezależny od kultury**? Nawet materiał geometryczny może być badanym w **różnym stopniu znany**.
+- Zadania podobne do testowych krążą w czasopismach i internecie – problem **znaności–nowości materiału**.
+- Na wynik wpływa **obeznanie z sytuacją testową** („bycie osobą badaną”, egzaminy).
+`,
+      flashcards: [
+        ["Co mierzą Testy Cattella?", "Inteligencję płynną – podstawowy czynnik zdolności („basic intelligence”)."],
+        ["Inteligencja płynna wg Cattella", "Wyznacznik ogólnych, potencjalnych możliwości intelektualnych, przy rozwoju w optymalnych warunkach wewnętrznych i zewnętrznych."],
+        ["Dlaczego testy Cattella są niewerbalne?", "Cattell uważał, że miara inteligencji płynnej musi być niezależna kulturowo – oparta wyłącznie na materiale niewerbalnym."],
+        ["Materiał pierwszych testów Cattella", "Obiekty znane i uniwersalne (słońce, księżyc, gwiazdy), potem figury geometryczne."],
+        ["Wersje testów Cattella i wiek", "CFT 1-R: 4–9 lat; CFT 20-R: 8–59 lat; CFT 3: licealiści, studenci, dorośli z wyższym wykształceniem."],
+        ["Dlaczego powstał CFT 20-R?", "CFT 20 (1978) po 20 latach okazał się za łatwy – efekt sufitowy; nowa wersja ma trudniejsze zadania i krótszy czas."],
+        ["Autorzy CFT 20-R", "Rudolph Weiß i Bernhard Weiß (2006); polska standaryzacja – Pracownia Testów Psychologicznych PTP."],
+        ["Edukcja relacji vs edukcja korelatu", "Relacji – wykrywanie zależności między elementami (analiza); korelatu – znajdowanie elementu powiązanego określoną relacją (synteza)."],
+        ["4 podtesty CFT 20-R", "Serie, Klasyfikacje, Matryce, Wnioskowanie topologiczne (w każdej z 2 części)."],
+        ["Podtest Klasyfikacje (CFT 20-R)", "Z 5 figur trzeba znaleźć 2 różniące się od pozostałych trzech – dostrzeganie cech wspólnych."],
+        ["Podtest Matryce (CFT 20-R)", "Uzupełnianie układów uporządkowanych według dwóch zasad naraz – podwójny układ odniesienia."],
+        ["Podtest Wnioskowanie topologiczne", "Wybór układu elementów, który replikuje warunki spełnione w układzie wzorcowym."],
+        ["Czas badania CFT 20-R", "Nie mniej niż 60 minut na cały test z instrukcjami."],
+        ["Zastosowania CFT 20-R", "Selekcja dorosłych, doradztwo zawodowe, poradnictwo szkolne („diagnoza, prognoza, korekta”), badania naukowe."],
+        ["CFT 3 – budowa i czas", "Dwie analogiczne części A i B, po 4 testy; zadania zamknięte; ok. 30 minut; można zrobić tylko część A."],
+        ["Krytyka testów neutralnych kulturowo", "Nawet figury geometryczne bywają różnie znane; zadania krążą w internecie (znaność materiału); wpływa obeznanie z sytuacją testową."]
+      ],
+      pairs: [
+        ["CFT 1-R", "dzieci 4–9 lat"],
+        ["CFT 20-R", "8–59 lat"],
+        ["CFT 3", "licealiści, studenci, dorośli z wyższym"],
+        ["Efekt sufitowy", "test za łatwy"],
+        ["Edukcja relacji", "analiza"],
+        ["Edukcja korelatu", "synteza"],
+        ["Serie", "uzupełnij progresywną serię"],
+        ["Klasyfikacje", "znajdź 2 różne z 5 figur"],
+        ["Matryce", "dwie zasady naraz"],
+        ["Wnioskowanie topologiczne", "replikacja układu wzorcowego"],
+        ["Weiß i Weiß", "autorzy CFT 20-R"],
+        ["Diagnoza, prognoza, korekta", "poradnictwo szkolne"]
+      ],
+      quiz: [
+        { q: "Testy Cattella mierzą przede wszystkim:", o: ["inteligencję płynną", "inteligencję skrystalizowaną", "pamięć roboczą", "osobowość"], a: 0, e: "„Basic intelligence” – potencjalne możliwości intelektualne." },
+        { q: "CFT 20-R jest przeznaczony dla osób w wieku:", o: ["8–59 lat", "4–9 lat", "16–69 lat", "tylko studentów"], a: 0, e: "CFT 1-R: 4–9 lat; CFT 3: licealiści, studenci, dorośli z wyższym." },
+        { q: "Dlaczego opracowano CFT 20-R?", o: ["CFT 20 okazał się za łatwy – efekt sufitowy", "CFT 20 był za trudny", "zmieniła się teoria Cattella", "CFT 20 nie miał norm"], a: 0, e: "Nowa wersja ma trudniejsze zadania i krótsze czasy." },
+        { q: "Wykrywanie zależności między elementami (analiza) to:", o: ["edukcja relacji", "edukcja korelatu", "wnioskowanie topologiczne", "klasyfikacja"], a: 0, e: "Edukcja korelatu wymaga syntezy." },
+        { q: "Podtest, w którym z 5 figur trzeba znaleźć 2 różniące się od pozostałych, to:", o: ["Klasyfikacje", "Serie", "Matryce", "Wnioskowanie topologiczne"], a: 0, e: "Wymaga dostrzegania cech wspólnych." },
+        { q: "Ile czasu trzeba przeznaczyć na cały CFT 20-R z instrukcjami?", o: ["nie mniej niż 60 minut", "ok. 15 minut", "ok. 30 minut", "ok. 3 godziny"], a: 0, e: "CFT 3 trwa ok. 30 minut." },
+        { q: "CFT 3 składa się z:", o: ["dwóch analogicznych części A i B, po 4 testy", "11 podtestów", "jednej części z matrycami", "testów werbalnych"], a: 0, e: "Badanie skrócone – tylko część A." },
+        { q: "Główny zarzut wobec testów neutralnych kulturowo to:", o: ["nawet materiał geometryczny bywa różnie znany badanym", "są zbyt krótkie", "nie mają norm", "są werbalne"], a: 0, e: "Wpływa też obeznanie z sytuacją testową i znaność zadań." }
+      ]
+    },
+    // ------------------------------------------------------------------
+    {
+      id: "wais-r",
+      title: "WAIS-R(PL): budowa, podtesty i badanie",
+      notes: `
+Źródło: *WAIS-R(PL).pdf* (prezentacja z zajęć; na podstawie: E. Hornowska, *Testy psychologiczne. Teoria i praktyka*; J. Strelau, D. Doliński, *Psychologia. Podręcznik akademicki*, t. 1).
+
+## David Wechsler (1896–1981)
+- Amerykański psycholog, autor skal inteligencji dla **dzieci (WISC)** i **dorosłych (WAIS)**.
+- W latach **1914–1918** współpracował z **armią USA** – testy dla nowych żołnierzy.
+- Od **1932** szef kliniki uniwersyteckiej **Szpitala Psychiatrycznego Bellevue** w Nowym Jorku.
+- Wyniki przedstawił na skali o **średniej 100 i odchyleniu standardowym 15**.
+
+## Inteligencja według Wechslera
+- **Ogólna zdolność** jednostki do **celowego działania**, **racjonalnego myślenia** i **efektywnego współdziałania ze środowiskiem**.
+- Zachowania inteligentne zależą też od **czynników pozaintelektualnych**: **emocji, motywacji** i procesów **hamowania impulsów**.
+
+## WAIS-R(PL)
+- **Najpopularniejszy** test do pomiaru **inteligencji ogólnej** u dorosłych; **11 testów** badających różne zdolności poznawcze.
+- Wersja dla dorosłych: **16–69 r.ż.**
+
+## 11 podtestów i co badają
+| Podtest | Co bada |
+|---|---|
+| **Wiadomości** | ciekawość intelektualną, gotowość do gromadzenia wiedzy, zakres informacji, korzystanie z **pamięci długotrwałej** |
+| **Powtarzanie cyfr** | koncentrację, uwagę, możliwości uczenia się, posługiwanie się wzorcami i ich zmienianie |
+| **Słownik** | ogólną **inteligencję słowną**, używanie języka, uczenie się słowne, wykorzystanie edukacji |
+| **Arytmetyka** | rozumowanie liczbowe i tempo manipulacji liczbami, koncentrację, rozumowanie logiczne |
+| **Rozumienie** | wiedzę o **regułach społecznych i moralnych**, ocenianie sytuacji społecznych |
+| **Podobieństwa** | **abstrakcyjne rozumowanie**, myślenie asocjacyjne, operowanie pojęciami |
+| **Braki w obrazkach** | kontakt z rzeczywistością, związek części z całością, odróżnianie istotnych detali od nieistotnych |
+| **Porządkowanie obrazków** | rozumienie **sytuacji interpersonalnych**, przewidywanie konsekwencji |
+| **Klocki (wzory z klocków)** | koordynację wzrokowo-ruchową, **analizę i syntezę**, przeorganizowywanie działań |
+| **Układanki** | rozróżnianie podobnych konfiguracji, analizę i syntezę, koordynację, szybkość manipulacji |
+| **Symbole cyfr** | zdolność uczenia się, koncentrację, **pamięć krótkotrwałą**, koordynację wzrokowo-ruchową |
+
+## Przebieg badania
+- Najpierw **wywiad psychologiczny** i dane personalne.
+- **Ogólna instrukcja**, a przed podskalami instrukcje szczegółowe (gdy niejasna – powtórzyć lub uszczegółowić).
+- Całe badanie **w obecności psychologa**, najlepiej **bez innych osób**; prowadzi i interpretuje je **tylko psycholog**.
+- Trwa **ok. 1,5 godziny**.
+- Badany zwykle **nie dostaje informacji pisemnej** – otrzymuje **ogólną informację ustną**; może dopytywać, a psycholog odpowiada do pewnego stopnia szczegółowości.
+- Psycholog sporządza **opinię pisemną**, którą może udostępnić **lekarzowi psychiatrze lub innym psychologom**; poza nimi i badanym nikt nie zna wyników (wyjątek: **ekspertyzy sądowe i konsultingowe**).
+`,
+      flashcards: [
+        ["David Wechsler – najważniejsze fakty", "Amerykański psycholog (1896–1981), autor skal WISC i WAIS; testy dla armii USA w 1914–1918; od 1932 szef kliniki szpitala Bellevue."],
+        ["Inteligencja według Wechslera", "Ogólna zdolność do celowego działania, racjonalnego myślenia i efektywnego współdziałania ze środowiskiem."],
+        ["Czynniki pozaintelektualne inteligencji (Wechsler)", "Emocje, motywacja, procesy hamowania impulsów."],
+        ["Skala wyników Wechslera", "Średnia 100, odchylenie standardowe 15."],
+        ["Ile podtestów ma WAIS-R(PL)?", "11."],
+        ["Dla kogo jest WAIS-R(PL)?", "Dla osób w wieku 16–69 lat."],
+        ["Podtest Wiadomości bada…", "Ciekawość intelektualną, gotowość do gromadzenia wiedzy, zakres informacji, korzystanie z pamięci długotrwałej."],
+        ["Podtest Powtarzanie cyfr bada…", "Koncentrację, uwagę, możliwości uczenia się, posługiwanie się wzorcami."],
+        ["Podtest Słownik bada…", "Ogólną inteligencję słowną, używanie języka, uczenie się słowne."],
+        ["Podtest Rozumienie bada…", "Wiedzę o regułach społecznych i moralnych oraz ocenianie sytuacji społecznych."],
+        ["Podtest Podobieństwa bada…", "Abstrakcyjne rozumowanie logiczne, myślenie asocjacyjne, operowanie pojęciami."],
+        ["Podtest Porządkowanie obrazków bada…", "Rozumienie sytuacji interpersonalnych i przewidywanie konsekwencji."],
+        ["Podtest Symbole cyfr bada…", "Zdolność uczenia się, koncentrację, pamięć krótkotrwałą, koordynację wzrokowo-ruchową."],
+        ["Ile trwa badanie WAIS-R(PL)?", "Ok. 1,5 godziny."],
+        ["Komu psycholog może udostępnić opinię z WAIS-R?", "Lekarzowi psychiatrze lub innym psychologom; wyjątek – ekspertyzy sądowe i konsultingowe."],
+        ["Jaką informację o wynikach dostaje badany?", "Zwykle ogólną informację ustną (nie pisemną); może zadawać szczegółowe pytania."]
+      ],
+      pairs: [
+        ["WISC", "skala Wechslera dla dzieci"],
+        ["WAIS", "skala Wechslera dla dorosłych"],
+        ["Bellevue", "szpital, w którym pracował Wechsler"],
+        ["Średnia 100, SD 15", "skala wyników Wechslera"],
+        ["WAIS-R(PL)", "16–69 lat, 11 podtestów"],
+        ["Wiadomości", "pamięć długotrwała, zakres wiedzy"],
+        ["Słownik", "inteligencja słowna"],
+        ["Arytmetyka", "rozumowanie liczbowe"],
+        ["Rozumienie", "reguły społeczne i moralne"],
+        ["Podobieństwa", "myślenie abstrakcyjne"],
+        ["Braki w obrazkach", "istotne vs nieistotne detale"],
+        ["Porządkowanie obrazków", "sytuacje interpersonalne"],
+        ["Klocki", "analiza i synteza wzrokowo-przestrzenna"],
+        ["Symbole cyfr", "pamięć krótkotrwała, uczenie się"]
+      ],
+      quiz: [
+        { q: "WAIS-R(PL) jest przeznaczony dla osób w wieku:", o: ["16–69 lat", "8–59 lat", "6–16 lat", "powyżej 70 lat"], a: 0, e: "Dla dzieci – WISC." },
+        { q: "Ile podtestów ma WAIS-R(PL)?", o: ["11", "4", "16", "8"], a: 0, e: "Testy słowne i bezsłowne." },
+        { q: "Wechsler przedstawił wyniki na skali o średniej i odchyleniu standardowym:", o: ["100 i 15", "50 i 10", "5,5 i 2", "100 i 10"], a: 0, e: "Skala ilorazów inteligencji." },
+        { q: "Który podtest bada rozumienie sytuacji interpersonalnych i przewidywanie konsekwencji?", o: ["Porządkowanie obrazków", "Braki w obrazkach", "Układanki", "Symbole cyfr"], a: 0, e: "Historyjki obrazkowe." },
+        { q: "Który podtest bada wiedzę o regułach społecznych i moralnych?", o: ["Rozumienie", "Wiadomości", "Słownik", "Podobieństwa"], a: 0, e: "Ocenianie sytuacji społecznych." },
+        { q: "Ile trwa badanie WAIS-R(PL)?", o: ["ok. 1,5 godziny", "ok. 30 minut", "ok. 15 minut", "ok. 4 godziny"], a: 0, e: "Badanie poprzedza wywiad." },
+        { q: "Według Wechslera zachowania inteligentne zależą też od:", o: ["emocji, motywacji i hamowania impulsów", "wyłącznie od wiedzy", "tylko od wieku", "wzrostu i wagi"], a: 0, e: "Czynniki pozaintelektualne." },
+        { q: "Komu psycholog może udostępnić opinię z badania WAIS-R?", o: ["lekarzowi psychiatrze lub innym psychologom", "pracodawcy badanego bez zgody", "rodzinie badanego", "każdemu, kto poprosi"], a: 0, e: "Wyjątek: ekspertyzy sądowe i konsultingowe." }
+      ]
+    },
+    // ------------------------------------------------------------------
+    {
+      id: "wais-klinika",
+      title: "Diagnoza kliniczna na podstawie WAIS-R(PL)",
+      notes: `
+Źródło: *Diagnoza kliniczna na podstawie WAIS-R(PL).pdf*.
+
+## Podtesty w diagnozie klinicznej
+| Podtest | Interpretacja kliniczna |
+|---|---|
+| **Wiadomości** | pamięć długotrwała, trwałość i wierność odtwarzania, zainteresowania. **Najmniej podatny** na czynniki patologiczne (razem ze Słownikiem), **najpóźniej reaguje na zmiany organiczne** → pozwala oszacować **przedchorobowy iloraz inteligencji** |
+| **Powtarzanie cyfr** | pamięć bezpośrednia, **operacyjna**, koncentracja. Zaburzenia tu to podstawowe zaburzenia w **schizofrenii** (obniżenie funkcji poznawczych zaczyna się nawet **2 lata przed ostrą psychozą**). Wynik obniża się przy przemęczeniu, hałasie, dystraktorach; nieznacznie z wiekiem |
+| **Słownik** | definiowanie i rozumienie słów, zasięg pojęć, tworzenie pojęć. Wysoki wynik – wysoka **inteligencja werbalna**, sprzyjające warunki wychowawcze, dobra pamięć, ambicje intelektualne |
+| **Arytmetyka** | rozwiązywanie problemów arytmetycznych – wskaźnik **giętkości i bystrości umysłu**, skupienia uwagi, logicznego rozumowania. Dobre liczenie nie wyklucza uszkodzeń organicznych – może być **wytrenowane** (ważny zawód) |
+| **Rozumienie** | rozumienie sytuacji społecznych i norm, korzystanie z doświadczeń, sądy wartościujące, **kontakt z rzeczywistością**; u osób słabo sprawnych intelektualnie – **stopień uspołecznienia**. Niskie wyniki: nadmierna zależność, niedojrzałość, małe zaangażowanie w relacje, unikanie odpowiedzialności |
+| **Podobieństwa** | związki między pojęciami, **myślenie abstrakcyjne**, różnicowanie cech istotnych od nieistotnych; jeden z **czulszych testów upośledzenia** i **sztywności myślenia**. Niskie wyniki: myślenie zbyt **konkretne**, sztywne, negatywizm |
+| **Braki w obrazkach** | koncentracja, spostrzeganie, relacja część–całość, organizacja percepcyjna; dobrze **wykrywa upośledzenie**. Niskie wyniki: lękliwość, przywiązanie do nieistotnych szczegółów, brak koncentracji |
+| **Porządkowanie obrazków** | historyjki obrazkowe – rozumienie złożonych sytuacji (organizowanie, przewidywanie, planowanie), momenty kluczowe, myślenie **przyczynowo-skutkowe** |
+| **Klocki** | **najlepszy podtest skali bezsłownej**: analiza i synteza, zdolności wzrokowo-przestrzenne; pozwala na analizę **jakościową** (styl pracy i myślenia). Wykrywa drobne **organiczne uszkodzenia** (płaty czołowe); po **45 r.ż.** wyniki zwykle gorsze |
+| **Układanki** | **najsłabiej koreluje** z pozostałymi testami; pozwala analizować styl myślenia i pracy |
+| **Symbole cyfr** | zdolność uczenia się, koordynacja wzrokowo-ruchowa, odporność na dystraktory; wyniki **obniżają się z wiekiem**. Niski wynik przy wysokich pozostałych → **osoba lękowa** |
+
+## Profile wyników (psychogramy)
+| Grupa | Słowna vs bezsłowna | Dobrze | Słabo |
+|---|---|---|---|
+| **Organiczne uszkodzenia mózgu** | **słowna > bezsłowna** | Wiadomości, Rozumienie | Arytmetyka, Podobieństwa, Klocki, Układanki, Symbole cyfr, Powtarzanie cyfr (zwłaszcza **wspak**) |
+| **Schizofrenia** | **słowna > bezsłowna** | Wiadomości, Słownik, (Rozumienie), cyfry **wprost** | Arytmetyka, Symbole cyfr, cyfry **wspak**; Klocki lepiej niż Układanki; **psychogram nierównomierny** (duże zróżnicowanie) |
+| **Osobowość psychopatyczna** | **bezsłowna > słowna** | Wiadomości, Układanki, (Porządkowanie obrazków) | Arytmetyka, Podobieństwa, Braki w obrazkach; Klocki + Braki < Układanki + Porządkowanie; zróżnicowanie przeciętne |
+| **Upośledzenie intelektualne** | **bezsłowna > słowna** | Powtarzanie cyfr, Układanki | Podobieństwa, Klocki |
+| **Pacjenci neurotyczni** | **słowna > bezsłowna** | Słownik, Wiadomości, Podobieństwa | Powtarzanie cyfr, Układanki, Symbole cyfr; Arytmetyka nieprzewidywalna (zwykle słaba) |
+
+> Na pamięć: skala **bezsłowna wyższa** tylko w **psychopatii** i **upośledzeniu intelektualnym**. W pozostałych (uszkodzenia organiczne, schizofrenia, nerwica) **słowna > bezsłowna**. **Wiadomości i Słownik** najodporniejsze → przedchorobowe IQ.
+`,
+      flashcards: [
+        ["Które podtesty są najmniej podatne na czynniki patologiczne?", "Wiadomości i Słownik – najpóźniej reagują na zmiany organiczne."],
+        ["Jak oszacować przedchorobowy iloraz inteligencji?", "Na podstawie Wiadomości i Słownika – najodporniejszych na patologię."],
+        ["Powtarzanie cyfr a schizofrenia", "Zaburzenia pamięci operacyjnej i koncentracji to podstawowe zaburzenia w schizofrenii; obniżenie funkcji poznawczych zaczyna się nawet 2 lata przed ostrą psychozą."],
+        ["Co obniża wynik Powtarzania cyfr poza patologią?", "Przemęczenie, hałas i inne dystraktory; nieznacznie wiek."],
+        ["Arytmetyka a uszkodzenia organiczne", "Dobre liczenie ich nie wyklucza – może być wytrenowane (ważne, jaki zawód wykonywał pacjent)."],
+        ["Rozumienie u osób słabo sprawnych intelektualnie", "Pozwala ocenić ich stopień uspołecznienia."],
+        ["Niskie wyniki w Rozumieniu mogą świadczyć o…", "Nadmiernej zależności, niedojrzałości, małym zaangażowaniu w relacje, unikaniu odpowiedzialności."],
+        ["Podobieństwa w diagnozie klinicznej", "Jeden z czulszych testów upośledzenia i sztywności myślenia; niskie wyniki – myślenie zbyt konkretne, negatywizm."],
+        ["Niskie wyniki w Brakach w obrazkach", "Lękliwość, przywiązanie do nieistotnych szczegółów, brak koncentracji."],
+        ["Klocki w diagnozie klinicznej", "Najlepszy podtest skali bezsłownej; wykrywa drobne uszkodzenia organiczne (płaty czołowe); po 45. r.ż. wyniki gorsze."],
+        ["Który podtest najsłabiej koreluje z pozostałymi?", "Układanki."],
+        ["Niskie Symbole cyfr przy wysokich pozostałych wynikach", "Mogą wskazywać na osobę lękową."],
+        ["WAIS-R a organiczne uszkodzenia mózgu", "Słowna > bezsłowna; Wiadomości i Rozumienie dobre; słabe Arytmetyka, Podobieństwa, Klocki, Układanki, Symbole cyfr i cyfry wspak."],
+        ["WAIS-R a schizofrenia", "Słowna > bezsłowna; Wiadomości i Słownik dobre; cyfry wprost dobre, wspak słabe; Klocki lepiej niż Układanki; psychogram nierównomierny."],
+        ["WAIS-R a osobowość psychopatyczna", "Bezsłowna > słowna; wysokie Wiadomości i Układanki; słabe Arytmetyka, Podobieństwa, Braki w obrazkach."],
+        ["WAIS-R a upośledzenie intelektualne", "Bezsłowna > słowna; stosunkowo dobre Powtarzanie cyfr i Układanki; niskie Podobieństwa i Klocki."],
+        ["WAIS-R u pacjentów neurotycznych", "Słowna > bezsłowna; wysokie Słownik i Wiadomości, dobre Podobieństwa; niskie Powtarzanie cyfr, Układanki, Symbole cyfr."],
+        ["W których grupach skala bezsłowna jest wyższa od słownej?", "W osobowości psychopatycznej i upośledzeniu intelektualnym."]
+      ],
+      pairs: [
+        ["Przedchorobowe IQ", "Wiadomości i Słownik"],
+        ["Schizofrenia – cyfry", "wprost dobrze, wspak słabo"],
+        ["Psychogram nierównomierny", "schizofrenia"],
+        ["Psychopatia", "bezsłowna > słowna"],
+        ["Upośledzenie intelektualne", "niskie Podobieństwa i Klocki"],
+        ["Nerwica", "niskie Symbole cyfr i Układanki"],
+        ["Uszkodzenia organiczne", "dobre Wiadomości i Rozumienie"],
+        ["Klocki", "płaty czołowe, gorzej po 45 r.ż."],
+        ["Układanki", "najsłabsza korelacja z resztą"],
+        ["Niskie Symbole cyfr", "osoba lękowa"],
+        ["Podobieństwa – niski wynik", "myślenie zbyt konkretne"],
+        ["Rozumienie – osoby słabo sprawne", "stopień uspołecznienia"]
+      ],
+      open: [
+        { q: "Jak interpretuje się podtesty WAIS-R(PL) w diagnozie klinicznej?", a: "**Wiadomości i Słownik** – najmniej podatne na patologię, najpóźniej reagują na zmiany organiczne → **przedchorobowe IQ**. **Powtarzanie cyfr** – pamięć operacyjna i koncentracja; zaburzenia typowe dla **schizofrenii** (nawet 2 lata przed psychozą), obniża je też zmęczenie i hałas. **Arytmetyka** – giętkość umysłu (ale bywa wytrenowana). **Rozumienie** – sytuacje społeczne, kontakt z rzeczywistością, uspołecznienie. **Podobieństwa** – myślenie abstrakcyjne, czuły test upośledzenia i sztywności. **Braki w obrazkach** – spostrzeganie, wykrywa upośledzenie. **Porządkowanie obrazków** – myślenie przyczynowo-skutkowe. **Klocki** – najlepszy podtest bezsłowny, uszkodzenia czołowe, gorzej po 45 r.ż. **Układanki** – najsłabiej korelują. **Symbole cyfr** – uczenie się; niski wynik przy wysokich innych → lęk." },
+        { q: "Opisz profile wyników WAIS-R w różnych zaburzeniach.", a: "**Uszkodzenia organiczne**: słowna > bezsłowna; Wiadomości i Rozumienie dobre; słabe Arytmetyka, Podobieństwa, Klocki, Układanki, Symbole cyfr, cyfry wspak. **Schizofrenia**: słowna > bezsłowna; Wiadomości i Słownik dobre; cyfry wprost dobre, wspak słabe; Arytmetyka i Symbole słabe; Klocki > Układanki; **psychogram nierównomierny**. **Osobowość psychopatyczna**: **bezsłowna > słowna**; wysokie Wiadomości i Układanki; słabe Arytmetyka, Podobieństwa, Braki w obrazkach. **Upośledzenie**: **bezsłowna > słowna**; dobre Powtarzanie cyfr i Układanki; niskie Podobieństwa i Klocki. **Nerwica**: słowna > bezsłowna; wysokie Słownik i Wiadomości; niskie Powtarzanie cyfr, Układanki, Symbole cyfr." }
+      ],
+      quiz: [
+        { q: "Które podtesty pozwalają oszacować przedchorobowy iloraz inteligencji?", o: ["Wiadomości i Słownik", "Klocki i Układanki", "Symbole cyfr i Arytmetyka", "Powtarzanie cyfr i Braki w obrazkach"], a: 0, e: "Są najmniej podatne na czynniki patologiczne." },
+        { q: "Zaburzenia w Powtarzaniu cyfr są szczególnie charakterystyczne dla:", o: ["schizofrenii", "nerwicy", "psychopatii", "upośledzenia"], a: 0, e: "Obniżenie zaczyna się nawet 2 lata przed ostrą psychozą." },
+        { q: "Który podtest jest uznawany za najlepszy w skali bezsłownej?", o: ["Klocki", "Układanki", "Symbole cyfr", "Braki w obrazkach"], a: 0, e: "Wykrywa drobne uszkodzenia organiczne (płaty czołowe)." },
+        { q: "Który podtest najsłabiej koreluje z pozostałymi?", o: ["Układanki", "Wiadomości", "Słownik", "Arytmetyka"], a: 0, e: "Pozwala za to analizować styl pracy i myślenia." },
+        { q: "Skala bezsłowna jest wyższa od słownej w przypadku:", o: ["osobowości psychopatycznej", "schizofrenii", "organicznych uszkodzeń mózgu", "nerwicy"], a: 0, e: "Także w upośledzeniu intelektualnym." },
+        { q: "Nierównomierny psychogram (duże zróżnicowanie wyników podtestów) jest typowy dla:", o: ["schizofrenii", "psychopatii", "upośledzenia intelektualnego", "nerwicy"], a: 0, e: "W psychopatii zróżnicowanie jest zwykle przeciętne." },
+        { q: "Niskie wyniki w Symbolach cyfr przy wysokich wynikach w pozostałych podtestach mogą świadczyć o:", o: ["lęku", "upośledzeniu", "psychopatii", "wysokiej inteligencji"], a: 0, e: "Symbole cyfr wymagają odporności na dystraktory." },
+        { q: "U osób z upośledzeniem intelektualnym niskie wyniki występują zwłaszcza w:", o: ["Podobieństwach i Klockach", "Powtarzaniu cyfr i Układankach", "Wiadomościach", "Słowniku"], a: 0, e: "Powtarzanie cyfr i Układanki bywają stosunkowo dobre." },
+        { q: "Dobre wyniki w Arytmetyce nie wykluczają uszkodzeń organicznych, bo:", o: ["liczenie może być wytrenowane zawodowo", "Arytmetyka nie mierzy inteligencji", "test jest za łatwy", "wynik zależy tylko od wieku"], a: 0, e: "Ważne, czym zajmował się pacjent." }
       ]
     }
   ]
