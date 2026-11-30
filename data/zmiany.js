@@ -2,6 +2,11 @@
 // Nowy wpis dopisuj NA GÓRZE listy; „v” musi być unikalne i rosnące (data + litera, np. "2026-10-29b").
 window.CHANGELOG = [
   {
+    v: "2026-11-30a",
+    date: "30 listopada 2026",
+    items: ["💭 Kelly i Lewin w koncepcjach poznawczych mają teraz nagłówki w jednym schemacie: 1. Struktura – 2. Dynamika – 3. Rozwój (także w tabeli porównawczej)."]
+  },
+  {
     v: "2026-11-28a",
     date: "28 listopada 2026",
     items: [

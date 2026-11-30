@@ -1373,9 +1373,9 @@ Schemat dla każdej teorii: **1. osobowość i cecha → 2. jak działa (motyw /
 - Pojęcia: **kategoria**, **schemat**, **prototyp** (najlepszy egzemplarz kategorii), **skrypt** (typowa sekwencja zdarzeń, np. w restauracji).
 
 ## Kelly i Lewin – porównanie
-Schemat: **1. osobowość (struktura) → 2. jak działa (dynamika) → 3. rozwój**. Źródła: **[kolos]** notatki z kolosa; **[opr.]** „Psychologia osobowości – opracowane zagadnienia” (pyt. 34–35); **[HL]** notatki z Halla i Lindzeya (rozdz. 10, s. 391–425); **[Pervin]** notatki z Pervina; **[dod.]** źródła dodatkowe.
+Schemat: **1. struktura → 2. dynamika → 3. rozwój**. Źródła: **[kolos]** notatki z kolosa; **[opr.]** „Psychologia osobowości – opracowane zagadnienia” (pyt. 34–35); **[HL]** notatki z Halla i Lindzeya (rozdz. 10, s. 391–425); **[Pervin]** notatki z Pervina; **[dod.]** źródła dodatkowe.
 
-| | 1. Osobowość to… | 2. Jak działa? | 3. Rozwój |
+| | 1. Struktura (osobowość to…) | 2. Dynamika (jak działa?) | 3. Rozwój |
 |---|---|---|---|
 | **Kelly** | **system konstruktów osobistych**, przez które człowiek interpretuje świat | **przewidywanie zdarzeń**; konstrukty kierują procesami i wyborem | **zmienny**: konstrukty zmieniają się pod wpływem doświadczenia |
 | **Lewin** | osoba (O) w środowisku psychologicznym (Ś) = **przestrzeń życiowa** | potrzeby → **napięcie** → wartościowość i siły → **lokomocja** | **ciągły, bez stadiów**: różnicowanie, integracja, realność |
@@ -1387,7 +1387,7 @@ Schemat: **1. osobowość (struktura) → 2. jak działa (dynamika) → 3. rozw�
 ## George Kelly – teoria konstruktów osobistych
 Teoria z **1955 r.**; Kelly był **klinicystą**, a teoria wyrosła z praktyki terapeutycznej.
 
-**1. Osobowość**
+**1. Struktura (osobowość)**
 - **Alternatywizm konstruktywny**: każdy rozumie świat na swój sposób, a każde zdarzenie można zinterpretować na wiele sposobów; nie ma jednej „obiektywnej” interpretacji – teorie (także naukowe) to tylko różne konstrukcje.
 - **Człowiek jako naukowiec**: stawia hipotezy o świecie, sprawdza je i poprawia; jest **zorientowany na przyszłość**. Ludzie są jednocześnie **wolni** (sami nadają znaczenie zdarzeniom) i **zdeterminowani** (nie wyjdą poza własne konstrukty).
 - **Osobowość** to **system konstruktów**, za pomocą których człowiek nadaje sens swojemu zachowaniu i światu.
@@ -1404,13 +1404,13 @@ Teoria z **1955 r.**; Kelly był **klinicystą**, a teoria wyrosła z praktyki t
 | świadomość | **słowne**, **przedsłowne** (powstały, zanim dziecko umiało mówić; zależność, ufność), **zanurzone** (jeden biegun mało dostępny; wg Pervina – kiedyś dało się je wyrazić słowami, a teraz biegun nie daje się zwerbalizować), **zawieszone** (element niedostępny po zmianie systemu) |
 | system jako całość | **złożony** (wiele powiązanych konstruktów, wiele poziomów) albo **prosty** (mało, niepowiązane) – złożoność poznawcza |
 
-**2. Jak działa?**
+**2. Dynamika (jak działa?)**
 - **Postulat podstawowy**: procesy człowieka są psychologicznie ukierunkowane przez sposób, w jaki **przewiduje (antycypuje) zdarzenia**. Motywacja **nie wymaga popędów** – człowiek po prostu jest aktywny i chce lepiej przewidywać.
 - **11 twierdzeń pochodnych**: konstrukcji (przewidujemy, interpretując **powtórzenia zdarzeń** – replikacja), indywidualności (ludzie różnią się konstruowaniem zdarzeń), organizacji (konstrukty tworzą **hierarchiczny system**), dychotomii (konstrukty są dwubiegunowe), wyboru (wybieramy biegun, który lepiej pozwala rozwinąć system), zakresu, doświadczenia (system zmienia się, gdy interpretujemy kolejne zdarzenia), modulacji (zmiana zależy od **przepuszczalności** konstruktów), fragmentacji (można używać niespójnych podsystemów), wspólnoty (podobne konstrukty = podobne doświadczenia) i **socjalności** (żeby wejść w rolę wobec kogoś, trzeba rozumieć jego konstrukty).
 - **Cykl O–P–K** (okrężność, prewencja, kontrola): rozważamy wiele konstruktów, wybieramy jeden kluczowy i decydujemy, który biegun wybrać – działamy.
 - Konstrukty wpływają na zachowanie: w sytuacjach rozumianych przez ten sam konstrukt zachowujemy się podobnie; konstrukty, którymi opisujemy innych, można zastosować do nas; różne konstrukty utrudniają porozumienie.
 
-**Emocje jako zmiana konstruktów**
+**Dynamika c.d.: emocje jako zmiana konstruktów**
 - **Lęk**: zdarzenia leżą **poza zakresem zastosowania** naszych konstruktów, więc nie umiemy ich przewidzieć.
 - **Zagrożenie**: świadomość, że zbliża się poważna zmiana w **rdzennych** konstruktach. **Wina**: poczucie utraty swojej **rdzennej roli**. **Wrogość**: **wymuszanie potwierdzenia** przewidywań, które już się nie sprawdziły.
 - Przykład: zawsze uważałaś, że „kto się dużo uczy, ten zdaje”. Uczysz się dużo i nie zdajesz – zdarzenie nie mieści się w konstrukcie → **lęk**. Jeśli konstrukt był rdzenny („jestem dobrą studentką”) → **zagrożenie**. To sygnał, że system konstruktów trzeba przebudować.
@@ -1426,7 +1426,7 @@ Teoria z **1955 r.**; Kelly był **klinicystą**, a teoria wyrosła z praktyki t
 ## Kurt Lewin – teoria pola
 **Psychologia topologiczna**; Lewin wywodził się z **psychologii postaci**, a pojęcie **pola** zapożyczył z fizyki.
 
-**1. Osobowość (struktura)**
+**1. Struktura (osobowość)**
 - **Zachowanie jest funkcją osoby i środowiska: Z = f(O, Ś)** (ang. B = f(P, E)); osoba i środowisko są od siebie zależne.
 - **Pole** to ogół **współistniejących faktów**, pojmowanych jako wzajemnie od siebie zależne. Opis **topologiczny**: liczą się relacje (część–całość, powiązanie–brak powiązania), a nie wielkość czy kształt.
 - **Przestrzeń życiowa (L)** = **osoba (P)** otoczona **środowiskiem psychologicznym (E)** – cała rzeczywistość psychologiczna, ogół faktów, które mogą zdeterminować zachowanie w danej chwili. Poza nią jest **świat fizyczny** (nie-E: niepsychologiczne aspekty świata, także fakty społeczne). Fakt fizyczny **nie działa wprost** na osobę – musi najpierw zaistnieć w środowisku psychologicznym.
@@ -1434,7 +1434,7 @@ Teoria z **1955 r.**; Kelly był **klinicystą**, a teoria wyrosła z praktyki t
 - **Regiony** reprezentują fakty: w osobie to **potrzeby** (każda w osobnej komórce), w środowisku **wartościowości** (każda w osobnym regionie). Im więcej regionów i połączeń, tym „bogatsza” osobowość.
 - **Granice** mają różną przenikalność i siłę. Stopień powiązania regionów zależy od: odległości, liczby granic, siły granic i cech powierzchniowych regionów (**płynne–sztywne**). Regiony osoby są powiązane, gdy mogą się komunikować; regiony środowiska – gdy osoba może się między nimi przemieszczać.
 
-**2. Jak działa? (dynamika)**
+**2. Dynamika (jak działa?)**
 - Osoba to złożony **system energetyczny**. **Energia psychiczna** uwalnia się, gdy system wychodzi z równowagi, bo w jednej części rośnie napięcie; gdy napięcie się wyrówna, system wraca do spoczynku.
 - **Napięcie** to stan regionu wewnętrzno-osobistego względem innych regionów. Wyrównywanie napięcia to **proces**: myślenie, przypominanie, spostrzeganie, działanie.
 - **Potrzeba** (= motyw, pragnienie, popęd, impuls) wzbudza napięcie: stan fizjologiczny (głód), pragnienie czegoś (posady) albo **zamiar** (pójścia na spotkanie). Potrzeby są w dużej mierze **społeczne**.
