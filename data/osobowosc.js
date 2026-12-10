@@ -15,6 +15,7 @@ window.SUBJECTS.push({
     "psychologia-osobowości-egzamin.pdf (79 pytań egzaminacyjnych)",
     "Uczeniowe_ujecia_osobowosci.pdf – klasyczny behawioryzm (Pawłow, Watson, Thorndike, Skinner) oraz Dollard i Miller (na podstawie lektury Osobowość i psychoterapia, 1969, s. 32–92) w schemacie osobowość–działanie–rozwój",
     "Kelly_Lewin.pdf – teoria konstruktów osobistych (Kelly) i teoria pola (Lewin) w schemacie struktura–dynamika–rozwój",
+    "Literatura osobowość 2026 (zdjęcie listy) – temat 8: poznawczo-informacyjne ujęcie osobowości i Psychologia Ja (James, Higgins, Markus)",
     "Teorie_cech_notatka.pdf – Allport, Cattell, Eysenck, Wielka Piątka w schemacie cecha–działanie–rozwój (na podstawie McCrae i Costa, Osobowość dorosłego człowieka, 2005, notatek z kolosa i źródeł dodatkowych)",
     "Psychologia osobowości – wykłady.pdf",
     "to coś na kolosa osobowość.pdf",
@@ -1595,6 +1596,8 @@ Planowanie i wybór działań · koordynacja i integracja działań · samokontr
       id: "ja",
       title: "Psychologia Ja: James, Markus, Higgins i inni",
       notes: `
+> 📚 Wg „Literatura osobowość 2026” – temat 8: **Poznawczo-informacyjne ujęcie osobowości i Psychologia Ja**. Nazwiska ujęć na egzamin: **James, Higgins, Markus**.
+
 ## William James
 - **Ja podmiotowe (I)** – aktywny podmiot doświadczenia: doświadcza, myśli, czuje, działa; daje poczucie ciągłości i sprawstwa.
 - **Ja przedmiotowe (Me)** – wszystko, co można uczynić przedmiotem refleksji: wiedza o sobie, cechy, role, zasoby.
@@ -1643,6 +1646,12 @@ Ja jako **poznawcza reprezentacja**, część wiedzy o świecie. **Rodzina Ja** 
 | aktualne – **powinnościowe** | lęk, napięcie, poczucie winy | zaburzenia lękowe, chroniczny stres |
 
 > Na pamięć: Idealne → Insatysfakcja (smutek). Powinnościowe → Poczucie winy i lęk.
+
+## Literatura do wyboru (2026)
+- **Pervin, L. A., John, O. P.** (2002). *Osobowość. Teoria i badania*. Kraków: Wyd. UJ – **rozdz. 15, s. 529–570**.
+- **Oleś, P. K.** (2009). *Wprowadzenie do psychologii osobowości*. Warszawa: Scholar – **rozdz. 9.2, s. 241–277**.
+- **Strelau, J., Doliński, D.** (red.) (2008). *Psychologia*, t. 1. Gdańsk: GWP – **rozdz. 8.9, s. 731–749**.
+- **Pervin, L. A.** (2002). *Psychologia osobowości*. Gdańsk: GWP – **rozdz. 8, s. 240–275**.
 `,
       flashcards: [
         ["Ja podmiotowe vs przedmiotowe (James)", "Podmiotowe (I) – aktywny podmiot, który doświadcza i działa. Przedmiotowe (Me) – to, co wiem o sobie, przedmiot refleksji."],
