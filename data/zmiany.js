@@ -2,6 +2,11 @@
 // Nowy wpis dopisuj NA GÓRZE listy; „v” musi być unikalne i rosnące (data + litera, np. "2026-10-29b").
 window.CHANGELOG = [
   {
+    v: "2026-12-17b",
+    date: "17 grudnia 2026",
+    items: ["🌱 Koncepcje humanistyczne: nowa część o holistycznym podejściu Maslowa (holizm, syndrom osobowości, krytyka atomizmu) z książki „Motywacja i osobowość” + 5 fiszek i 3 pytania w quizie."]
+  },
+  {
     v: "2026-12-17a",
     date: "17 grudnia 2026",
     items: ["📚 Koncepcje humanistyczne: dopisana lista lektur na 2026 – obowiązkowe (Rogers, „O stawaniu się osobą”, rozdz. 6; Maslow, „Motywacja i osobowość”, s. 310–344) i do wyboru (Pervin i John, Oleś, Drat-Ruszczak)."]

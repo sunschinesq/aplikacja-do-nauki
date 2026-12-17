@@ -1254,6 +1254,16 @@ Schemat dla każdej teorii: **1. osobowość i cecha → 2. jak działa (motyw /
 
 **Ludzie samorealizujący się**: realizm, akceptacja siebie, spontaniczność, koncentracja na problemach (nie na sobie), potrzeba odosobnienia, autonomia, świeże spojrzenie na świat, doznania mistyczne (szczytowe), głębokie związki, demokratyczne postawy, filozoficzne poczucie humoru, twórczość, niezależność od kultury.
 
+### Maslow: holistyczne podejście do psychologii (rozdz. 18)
+> ✏️ Skrót na podstawie przedmowy i streszczenia rozdziału w *Motywacji i osobowości*. Pełny tekst s. 310–344 jeszcze do uzupełnienia.
+
+- **Holizm** – „kosmos jest jeden i wzajemnie powiązany”, tak samo **każda osoba jest jedna i wzajemnie powiązana**. Złożonego zachowania człowieka **nie da się sprowadzić** do prostszych części.
+- Nawet badając jeden wycinek (np. jedną potrzebę czy reakcję), badamy **część całości** – trzeba ją rozumieć przez całą osobę.
+- **Syndrom osobowości** – osobowość to **ustrukturowany, zorganizowany zespół** wyraźnie różnych części, które są ze sobą powiązane i razem tworzą całość (zmiana jednej części zmienia całość).
+- Przeciwnik podejścia **„analityczno-dysekcyjno-atomistyczno-newtonowskiego”** – zarzuca je **behawioryzmowi** i **psychoanalizie Freuda**.
+- **Myślenie atomistyczne** to wg Maslowa forma łagodnej psychopatologii albo niedojrzałości poznawczej. **Myślenie holistyczne** przychodzi naturalnie ludziom zdrowszym, **samorealizującym się**.
+- Wyższa natura człowieka (potrzeby wzrostu, wartości) jest **instynktopodobna** (*instinctoid*) – wpisana w naturę gatunku, ale słaba i łatwo ją stłumić.
+
 ## Carl Rogers
 - **Ja** – centralny konstrukt; zdrowie lub patologia zależą od pojęcia Ja.
 - Ja kształtuje się w dzieciństwie; **potrzeba samoakceptacji** (i akceptacji przez innych) stymuluje jego rozwój.
@@ -1303,7 +1313,12 @@ Schemat dla każdej teorii: **1. osobowość i cecha → 2. jak działa (motyw /
         ["Etapy cyklu doświadczenia (Perls, Zinker)", "Doznanie → figura → mobilizacja → działanie → kontakt → wycofanie."],
         ["Top dog i bottom dog", "Dwie warstwy osobowości neurotycznej wg Perlsa: „pan” i „poddany”."],
         ["3 potrzeby w teorii autodeterminacji", "Kompetencji, autonomii, więzi z innymi (Deci i Ryan)."],
-        ["Rodzaje regulacji motywacji zewnętrznej (Deci i Ryan)", "Zewnętrzna → introjekcyjna → przez identyfikację → zintegrowana (od najmniej do najbardziej autonomicznej)."]
+        ["Rodzaje regulacji motywacji zewnętrznej (Deci i Ryan)", "Zewnętrzna → introjekcyjna → przez identyfikację → zintegrowana (od najmniej do najbardziej autonomicznej)."],
+        ["Holizm wg Maslowa", "Człowiek jest jedną, wzajemnie powiązaną całością; złożonego zachowania nie da się sprowadzić do prostszych części, a badając wycinek badamy część całości."],
+        ["Syndrom osobowości (Maslow)", "Ustrukturowany, zorganizowany zespół wyraźnie różnych, ale powiązanych części tworzących całość."],
+        ["Jakie podejście krytykuje Maslow w rozdz. o holizmie?", "Analityczno-dysekcyjno-atomistyczne (newtonowskie) – behawioryzm i psychoanalizę Freuda."],
+        ["Myślenie atomistyczne vs holistyczne (Maslow)", "Atomistyczne – łagodna psychopatologia / niedojrzałość poznawcza; holistyczne – naturalne dla ludzi zdrowych, samorealizujących się."],
+        ["Co znaczy, że wyższa natura człowieka jest „instynktopodobna”?", "Potrzeby wzrostu są wpisane w naturę gatunku (jak instynkty), ale słabe i łatwe do stłumienia przez środowisko."]
       ],
       quiz: [
         { q: "Bezwarunkowa akceptacja, empatia i autentyczność to postawy terapeuty według:", o: ["Maslowa", "Rogersa", "Perlsa", "Frankla"], a: 1, e: "Rogers – terapia skoncentrowana na kliencie." },
@@ -1311,7 +1326,10 @@ Schemat dla każdej teorii: **1. osobowość i cecha → 2. jak działa (motyw /
         { q: "Pojęcia figury i tła pochodzą z teorii:", o: ["Rogersa", "Perlsa", "Deciego i Ryana", "Maslowa"], a: 1, e: "Perls – Gestalt." },
         { q: "Która potrzeba NIE należy do teorii autodeterminacji?", o: ["kompetencji", "autonomii", "więzi", "bezpieczeństwa"], a: 3, e: "Deci i Ryan: kompetencja, autonomia, więź." },
         { q: "Robię coś, bo czułabym się winna, gdybym tego nie zrobiła. To regulacja:", o: ["zewnętrzna", "introjekcyjna", "przez identyfikację", "zintegrowana"], a: 1, e: "Introjekcja – wartości przyjęte, ale nie uznane za własne (poczucie winy, presja)." },
-        { q: "Zdrowie psychiczne według Rogersa to:", o: ["zgodność Ja z doświadczeniem", "silne superego", "zaspokojenie potrzeb niedoboru", "brak lęku"], a: 0, e: "Kongruencja Ja i doświadczenia." }
+        { q: "Zdrowie psychiczne według Rogersa to:", o: ["zgodność Ja z doświadczeniem", "silne superego", "zaspokojenie potrzeb niedoboru", "brak lęku"], a: 0, e: "Kongruencja Ja i doświadczenia." },
+        { q: "Ustrukturowany, zorganizowany zespół różnych, ale powiązanych części osobowości to u Maslowa:", o: ["syndrom osobowości", "kompleks", "konstrukt osobisty", "pole psychologiczne"], a: 0, e: "Syndrom osobowości – podstawowe pojęcie holistycznego podejścia Maslowa." },
+        { q: "Maslow uważa myślenie atomistyczne za:", o: ["jedyną metodę naukową", "formę łagodnej psychopatologii lub niedojrzałości poznawczej", "cechę ludzi samorealizujących się", "podstawę holizmu"], a: 1, e: "Myślenie holistyczne jest naturalne dla ludzi zdrowszych, samorealizujących się." },
+        { q: "Które podejścia Maslow krytykuje jako analityczno-atomistyczne?", o: ["humanistyczne i egzystencjalne", "behawioryzm i psychoanalizę Freuda", "Gestalt i teorię pola", "psychologię pozytywną"], a: 1, e: "Przeciwstawia im holizm." }
       ]
     },
     // ------------------------------------------------------------------
