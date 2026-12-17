@@ -2,6 +2,11 @@
 // Nowy wpis dopisuj NA GÓRZE listy; „v” musi być unikalne i rosnące (data + litera, np. "2026-10-29b").
 window.CHANGELOG = [
   {
+    v: "2026-12-17a",
+    date: "17 grudnia 2026",
+    items: ["📚 Koncepcje humanistyczne: dopisana lista lektur na 2026 – obowiązkowe (Rogers, „O stawaniu się osobą”, rozdz. 6; Maslow, „Motywacja i osobowość”, s. 310–344) i do wyboru (Pervin i John, Oleś, Drat-Ruszczak)."]
+  },
+  {
     v: "2026-12-10a",
     date: "10 grudnia 2026",
     items: ["📚 Psychologia Ja: dopisana lista lektur na 2026 (Pervin i John, Oleś, Strelau i Doliński, Pervin – z rozdziałami i stronami) oraz informacja, że na egzamin liczą się ujęcia Jamesa, Higginsa i Markus."]

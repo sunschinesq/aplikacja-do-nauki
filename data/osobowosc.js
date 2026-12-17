@@ -16,6 +16,7 @@ window.SUBJECTS.push({
     "Uczeniowe_ujecia_osobowosci.pdf – klasyczny behawioryzm (Pawłow, Watson, Thorndike, Skinner) oraz Dollard i Miller (na podstawie lektury Osobowość i psychoterapia, 1969, s. 32–92) w schemacie osobowość–działanie–rozwój",
     "Kelly_Lewin.pdf – teoria konstruktów osobistych (Kelly) i teoria pola (Lewin) w schemacie struktura–dynamika–rozwój",
     "Literatura osobowość 2026 (zdjęcie listy) – temat 8: poznawczo-informacyjne ujęcie osobowości i Psychologia Ja (James, Higgins, Markus)",
+    "Literatura osobowość 2026 (zdjęcie listy) – temat 9: teoria humanistyczna (Rogers, Maslow), lektura obowiązkowa i do wyboru",
     "Teorie_cech_notatka.pdf – Allport, Cattell, Eysenck, Wielka Piątka w schemacie cecha–działanie–rozwój (na podstawie McCrae i Costa, Osobowość dorosłego człowieka, 2005, notatek z kolosa i źródeł dodatkowych)",
     "Psychologia osobowości – wykłady.pdf",
     "to coś na kolosa osobowość.pdf",
@@ -1232,6 +1233,8 @@ Schemat dla każdej teorii: **1. osobowość i cecha → 2. jak działa (motyw /
       id: "humanistyczne",
       title: "Koncepcje humanistyczne: Maslow, Rogers, Perls, Deci i Ryan",
       notes: `
+> 📚 Wg „Literatura osobowość 2026” – temat 9: **Teoria humanistyczna – teorie Rogersa i Maslowa**. Lektura **obowiązkowa**: Rogers, *O stawaniu się osobą*, rozdz. 6 (s. 141–159) i Maslow, *Motywacja i osobowość*, s. 310–344.
+
 ## Założenia nurtu humanistycznego
 - Człowiek to **unikalna całość**, więcej niż suma części (Ja + organizm).
 - Podstawowa właściwość natury ludzkiej to **rozwój**; główna motywacja – **samorealizacja**.
@@ -1274,6 +1277,16 @@ Schemat dla każdej teorii: **1. osobowość i cecha → 2. jak działa (motyw /
 - Motywacja **wewnętrzna** (autonomiczna, daje satysfakcję) vs **zewnętrzna** (kary i nagrody; może się uwewnętrznić).
 - Regulacja zewnętrzna, od najmniej do najbardziej autonomicznej: **zewnętrzna** → **introjekcyjna** (wartości przyjęte, ale nie własne) → **przez identyfikację** (cele uznane za własne) → **zintegrowana** z Ja.
 - Motywacja wewnętrzna wymaga **wsparcia**; jego przeciwieństwo, nadmierna **kontrola**, szkodzi.
+
+## Literatura (2026)
+**Obowiązkowa:**
+- **Rogers, C.** (2014). *O stawaniu się osobą* – **rozdz. 6: Co oznacza „stać się osobą”**, s. 141–159.
+- **Maslow, A.** (2006). *Motywacja i osobowość*. Warszawa: PWN – **s. 310–344** (Holistyczne podejście do psychologii).
+
+**Do wyboru:**
+- **Pervin, L. A., John, O. P.** (2002). *Osobowość. Teoria i badania*. Kraków: Wyd. UJ – **rozdz. 5 i 6, s. 169–230**.
+- **Oleś, P. K.** (2009). *Wprowadzenie do psychologii osobowości*. Warszawa: Scholar – **rozdz. 11.2 i 12.1, s. 307–329 i 331–347**.
+- **Drat-Ruszczak, K.** (2006). Teorie osobowości – podejście psychodynamiczne i humanistyczne. W: J. Strelau (red.), *Psychologia. Podręcznik akademicki*, t. 2 – **s. 640–651**.
 `,
       flashcards: [
         ["Podstawowe założenia psychologii humanistycznej", "Człowiek jako unikalna całość, dążenie do rozwoju i samorealizacji, człowiek z natury dobry, „tu i teraz”, wolny wybór, celowość."],
